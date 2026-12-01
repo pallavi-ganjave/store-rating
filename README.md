@@ -61,7 +61,13 @@ The frontend proxies all `/api` requests to the backend (see `frontend/vite.conf
 
 ### 3. Log in
 
-Visit `http://localhost:5173` and log in with the admin account created by `npm run seed`.
+Visit `http://localhost:5173` and log in with the admin account created by `npm run seed`:
+
+| Email | Password |
+|---|---|
+| admin@example.com | Admin@123 |
+
+(These are the default `ADMIN_EMAIL` / `ADMIN_PASSWORD` values in `.env.example` — change them in your own `.env` before seeding if you want different credentials.)
 
 ## Tests
 
